@@ -1,0 +1,75 @@
+# Basic Python Learning Requirements
+# Install with: pip install -r requirements.txt
+
+# Code Quality and Development Tools
+black>=23.0.0              # Code formatter
+flake8>=6.0.0              # Linting
+pylint>=2.17.0             # Advanced linting
+autopep8>=2.0.0            # Auto code formatting
+
+# Testing Framework
+pytest>=7.4.0             # Testing framework
+pytest-cov>=4.1.0         # Coverage reporting
+pytest-mock>=3.11.0       # Mocking for tests
+
+# Data Analysis (Days 85-90)
+pandas>=2.0.0             # Data manipulation
+numpy>=1.24.0             # Numerical computing
+matplotlib>=3.7.0         # Basic plotting
+seaborn>=0.12.0           # Statistical visualization
+
+# Web Development and APIs (Days 60-65)
+requests>=2.31.0          # HTTP requests
+beautifulsoup4>=4.12.0    # Web scraping
+selenium>=4.10.0          # Browser automation
+flask>=2.3.0              # Web framework (optional)
+
+# Database Operations (Days 66-70)
+sqlite3                   # Built-in SQLite support
+sqlalchemy>=2.0.0         # ORM and database toolkit
+
+# GUI Development (Days 94-96)
+# tkinter is included with Python
+pillow>=10.0.0            # Image processing for GUI
+
+# File Processing and Data Formats
+openpyxl>=3.1.0           # Excel file support
+python-csv                # CSV processing (built-in)
+json5>=0.9.0              # Enhanced JSON support
+
+# Concurrency and Async (Days 80-84)
+asyncio                   # Built-in async support
+aiohttp>=3.8.0            # Async HTTP client/server
+threading                 # Built-in threading (Python standard library)
+
+# Date and Time Handling
+python-dateutil>=2.8.0    # Extended date utilities
+
+# Development and Debugging
+ipython>=8.14.0           # Enhanced Python shell
+jupyter>=1.0.0            # Jupyter notebooks (optional)
+pdb                       # Built-in Python debugger
+
+# Documentation
+sphinx>=7.0.0             # Documentation generator
+mkdocs>=1.5.0             # Markdown documentation
+
+# Optional: Advanced Libraries for Capstone Projects
+# fastapi>=0.100.0        # Modern web framework
+# streamlit>=1.25.0       # Data app framework
+# plotly>=5.15.0          # Interactive visualization
+# dash>=2.11.0            # Web apps for data science
+
+# Development Dependencies (Optional)
+pre-commit>=3.3.0         # Git hooks for code quality
+bandit>=1.7.0             # Security linting
+mypy>=1.4.0               # Type checking
+
+# Note: Some packages are commented out to keep the basic installation lightweight.
+# Uncomment packages as needed for specific days or projects.
+
+# Installation commands for different phases:
+# Basic setup: pip install black flake8 pytest requests
+# Data phase: pip install pandas numpy matplotlib seaborn
+# Web phase: pip install beautifulsoup4 selenium flask
+# All dependencies: pip install -r requirements.txt

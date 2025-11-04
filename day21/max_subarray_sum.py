@@ -1,0 +1,19 @@
+"""
+Day 21: Maximum Subarray Sum (Kadane's Algorithm)
+Program: Find maximum sum of contiguous subarray
+"""
+
+def max_subarray_sum(arr):
+    max_sum = current_sum = arr[0]
+    
+    for i in range(1, len(arr)):
+        current_sum = max(arr[i], current_sum + arr[i])
+        max_sum = max(max_sum, current_sum)
+    
+    return max_sum
+
+if __name__ == "__main__":
+    arr = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+    print(f"Array: {arr}")
+    print(f"Maximum subarray sum: {max_subarray_sum(arr)}")
+
